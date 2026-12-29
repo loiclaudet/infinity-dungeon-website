@@ -1,0 +1,15 @@
+{
+  "name": "infinity-dungeon-website",
+  "compatibility_date": "2026-12-01",
+  // files only, no worker code: free and unmetered
+  "assets": {
+    "directory": "out",
+    "not_found_handling": "404-page",
+  },
+  // the dns records have to stay proxied (orange cloud) for these to apply
+  "routes": [
+    { "pattern": "www.infinitydungeon.com/*", "zone_name": "infinitydungeon.com" },
+    { "pattern": "infinitydungeon.com/*", "zone_name": "infinitydungeon.com" },
+  ],
+  "workers_dev": true,
+}
