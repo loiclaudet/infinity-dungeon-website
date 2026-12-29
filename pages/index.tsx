@@ -27,6 +27,7 @@ const Home: NextPage = () => {
                 width={575}
                 height={271}
                 priority
+                unoptimized
               />
             </div>
             <nav className={styles["play-buttons"]} aria-label="Download links">
