@@ -1,3 +1,3 @@
 ⚔️ [Infinity Dungeon](https://infinitydungeon.com/) ⚔️
 
-Static site on Cloudflare Workers, free plan. `yarn deploy` builds it and puts it live.
+Static site on Cloudflare Workers, free plan. A push to `main` deploys it, `yarn deploy` does it by hand.

@@ -12,4 +12,6 @@
     { "pattern": "infinitydungeon.com/*", "zone_name": "infinitydungeon.com" },
   ],
   "workers_dev": true,
+  // lets cloudflare build a test version of each pull request
+  "previews": {},
 }
